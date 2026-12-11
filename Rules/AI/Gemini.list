@@ -1,0 +1,10 @@
+# QuantumultX-Ultimate / Gemini
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Gemini/Gemini.list
+host, ai.google.dev, proxy
+host, alkalimakersuite-pa.clients6.google.com, proxy
+host-suffix, deepmind.com, proxy
+host-suffix, deepmind.google, proxy
+host-suffix, generativeai.google, proxy
+host-suffix, proactivebackend-pa.googleapis.com, proxy

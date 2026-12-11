@@ -1,0 +1,9 @@
+[
+  {
+    "type": "parser",
+    "url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js",
+    "sha256": "8496e51bcc0852151d7a364fe6306302fdfee5042f6d5bf04d7e0c525d058d62",
+    "bytes": 378368,
+    "mode": "reference-only"
+  }
+]

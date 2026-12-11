@@ -1,0 +1,191 @@
+[
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AI.png",
+    "sha256": "dea91e9e528c7f32e7bb7c4d390be6a0b8b65a89ff9d6d5e764e2c318201f98f",
+    "bytes": 9818,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Advertising.png",
+    "sha256": "ed4566a4a01e56c4b2fa987786be66836234e4e5cc33e3ab8fed87298ec45a25",
+    "bytes": 14638,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png",
+    "sha256": "89bfe107f21dd109d93f8d58671be06e0ad34a9f672ba96d228c2b3c3b89dfba",
+    "bytes": 4838,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png",
+    "sha256": "ca2161622dcc61e6e72f1906c0970ab604d19d7da513cc7fc243561b9543f171",
+    "bytes": 7081,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png",
+    "sha256": "2779f53f26cda315cc5624de87c51e51e6598210674875dce5271ef2a2d91691",
+    "bytes": 20153,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Direct.png",
+    "sha256": "32ee61a70150851c6b9f034da2a4f0d27230ba1776c5bca6b5e1dba056d62f68",
+    "bytes": 11224,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Discord.png",
+    "sha256": "7395cd4efb07f64eebf34eff0daae83404610b345a36f4e399fb0f0b0324d06d",
+    "bytes": 12217,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Disney.png",
+    "sha256": "064d15173c70c990e9b6f53b6f21dd9c0e16380b9a9ad360ad3ad95eb2b29722",
+    "bytes": 10231,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png",
+    "sha256": "2f5e1d63526c34b4a26194bf07c554d35b98b25bbfaa988611d6ecb77e3f511f",
+    "bytes": 11353,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png",
+    "sha256": "9fb913b9abee0f0152a9acc6772e89762a071f5a9bd706420f5768e96cb24481",
+    "bytes": 14031,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png",
+    "sha256": "0338f9c7e185e24bdc41bc55b7ee8c5cbb7dafb041d7a6addcef2884b85e73d3",
+    "bytes": 13045,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png",
+    "sha256": "e823cfdf07a78b833ceb8f66081d28b465b16aa15d923587e19cd38eb6042408",
+    "bytes": 10246,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Instagram.png",
+    "sha256": "7bd303f5ae4b771f97764cd15a7388268096795329192996277d60cfa830338f",
+    "bytes": 16709,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/JP.png",
+    "sha256": "1705c73948c387033338f0ec89ebdf094b8df879a94a2607030eebcd8675ba1b",
+    "bytes": 10255,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png",
+    "sha256": "31eb37edea6b63e72e0e7af7893b32a53f2df8c78d2edfb3fdfc02376b2b0bcf",
+    "bytes": 1243,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png",
+    "sha256": "a190c314b964c6e2efb6a00028ee4c2b28159f16d2280189d8a97a3cdc9e62a0",
+    "bytes": 3875,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png",
+    "sha256": "56f5e40b72a4279c12e3577f996a2fa003c9adafc86a66ed9a38c1ec60aa6bc4",
+    "bytes": 12999,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SG.png",
+    "sha256": "4ae0cafb686ce659d76647ffb18eae3991b3ed7e9a27c323ea12aec7dd2a287b",
+    "bytes": 10887,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png",
+    "sha256": "af656084c22d2409c989b20c89a4526af114aeb55b0e3b97484a40feff304ffb",
+    "bytes": 17767,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Steam.png",
+    "sha256": "dcc4adb21cc434c02df2dd15512c10a8838e46fe033c520e7eb51d0769876e17",
+    "bytes": 15992,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png",
+    "sha256": "2c462eea6576f4452f46437f509d0476e7a9ccf440124cb5aad2d8aa9ffe1feb",
+    "bytes": 10485,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png",
+    "sha256": "1af4c3abe4f3be8f1fa1677302aa40e7fb509b89707fbd79f07d209c36ba970e",
+    "bytes": 13559,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png",
+    "sha256": "a60f7e5520fc58e894b7dbc596972787c1d1403ee1251cee1cad700c0847c587",
+    "bytes": 8365,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png",
+    "sha256": "0f9c063af90c447c3546f512b8b2bdcd524f5a77dc47380eba7d451cf95be0be",
+    "bytes": 11759,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/WeChat.png",
+    "sha256": "8ebcadfdbcb27c18bb4a7bef9821bd815d705aa2d3d9df0711b2d1bca719bd3c",
+    "bytes": 20675,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png",
+    "sha256": "1ff428e8f81e5b959cd7a1181f9f7279315e5d04de3b052886fc60834c28529d",
+    "bytes": 9092,
+    "mode": "reference-only"
+  },
+  {
+    "type": "icon",
+    "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png",
+    "sha256": "c3f28b1464ac9b8d01ca44b83e6d51d84d65fb4465141f3f380db59e6db4c461",
+    "bytes": 11576,
+    "mode": "reference-only"
+  }
+]

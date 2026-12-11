@@ -1,0 +1,30 @@
+[
+  {
+    "type": "rewrite",
+    "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/AmapAds.conf",
+    "sha256": "d0c1caf909e3e9151ec890eb31bc14dc28b34c49d6c8a1ef42c147cd949564b3",
+    "bytes": 3924,
+    "mode": "reference-only"
+  },
+  {
+    "type": "rewrite",
+    "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/GoofishAds.conf",
+    "sha256": "6112a98d133ccd602b6906e05c811f402ee1902a15b56397db9ebdde8d4321d1",
+    "bytes": 3423,
+    "mode": "reference-only"
+  },
+  {
+    "type": "rewrite-dependency",
+    "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/amap.js",
+    "sha256": "936aaaf97cf69b8a5a25ba49303c0470a16ac48851e8bf58080ff9f129ff7c48",
+    "bytes": 11559,
+    "mode": "reference-only"
+  },
+  {
+    "type": "rewrite-dependency",
+    "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/amdc.js",
+    "sha256": "8217f2150f8d12ae04d2c49b5da0a838e83f4de68b34df71c2da16cc1267898f",
+    "bytes": 633,
+    "mode": "reference-only"
+  }
+]

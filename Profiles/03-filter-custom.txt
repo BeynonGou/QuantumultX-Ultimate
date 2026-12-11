@@ -1,0 +1,20 @@
+# Replace matching 01 entry; do not add duplicate tags. Create policy first.
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/ChatGPT.list, tag=ChatGPT, force-policy=ChatGPT, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/Claude.list, tag=Claude, force-policy=Claude, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/Gemini.list, tag=Gemini, force-policy=Gemini, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/OtherAI.list, tag=其他AI, force-policy=其他AI, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/OverseasSocial.list, tag=海外社交, force-policy=海外社交, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/Telegram.list, tag=Telegram, force-policy=Telegram, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/Discord.list, tag=Discord, force-policy=Discord, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/YouTube.list, tag=YouTube, force-policy=YouTube, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/Netflix.list, tag=Netflix, force-policy=Netflix, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/InternationalMedia.list, tag=国际影视, force-policy=国际影视, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Development/GitHub.list, tag=GitHub, force-policy=GitHub, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/TikTok.list, tag=海外短视频, force-policy=海外短视频, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/System/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/System/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Gaming/Steam.list, tag=Steam, force-policy=Steam, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Domestic/BiliBili.list, tag=哔哩哔哩, force-policy=哔哩哔哩, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Domestic/WeChat.list, tag=微信, force-policy=微信, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Network/LAN.list, tag=NAS局域网, force-policy=NAS局域网, update-interval=86400, opt-parser=false, enabled=false

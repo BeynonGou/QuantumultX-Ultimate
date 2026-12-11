@@ -1,0 +1,35 @@
+# QuantumultX-Ultimate / Netflix
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Netflix/Netflix.list
+host, e13252.dscg.akamaiedge.net, proxy
+host, h-netflix.online-metrix.net, proxy
+host, netflix.com.edgesuite.net, proxy
+host-suffix, fast.com, proxy
+host-suffix, flxvpn.net, proxy
+host-suffix, netflix.ca, proxy
+host-suffix, netflix.com, proxy
+host-suffix, netflix.com.au, proxy
+host-suffix, netflix.com.edgesuite.net, proxy
+host-suffix, netflix.net, proxy
+host-suffix, netflixdnstest0.com, proxy
+host-suffix, netflixdnstest1.com, proxy
+host-suffix, netflixdnstest10.com, proxy
+host-suffix, netflixdnstest2.com, proxy
+host-suffix, netflixdnstest3.com, proxy
+host-suffix, netflixdnstest4.com, proxy
+host-suffix, netflixdnstest5.com, proxy
+host-suffix, netflixdnstest6.com, proxy
+host-suffix, netflixdnstest7.com, proxy
+host-suffix, netflixdnstest8.com, proxy
+host-suffix, netflixdnstest9.com, proxy
+host-suffix, netflixinvestor.com, proxy
+host-suffix, netflixstudios.com, proxy
+host-suffix, netflixtechblog.com, proxy
+host-suffix, nflxext.com, proxy
+host-suffix, nflximg.com, proxy
+host-suffix, nflximg.net, proxy
+host-suffix, nflxsearch.net, proxy
+host-suffix, nflxso.net, proxy
+host-suffix, nflxvideo.net, proxy
+host-suffix, us-west-2.amazonaws.com, proxy

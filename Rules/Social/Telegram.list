@@ -1,0 +1,28 @@
+# QuantumultX-Ultimate / Telegram
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Telegram/Telegram.list
+host, api.imem.app, proxy
+host, api.swiftgram.app, proxy
+host-suffix, cdn-telegram.org, proxy
+host-suffix, comments.app, proxy
+host-suffix, contest.com, proxy
+host-suffix, graph.org, proxy
+host-suffix, legra.ph, proxy
+host-suffix, mbrx.app, proxy
+host-suffix, quiz.directory, proxy
+host-suffix, stel.com, proxy
+host-suffix, t.me, proxy
+host-suffix, tdesktop.com, proxy
+host-suffix, telega.one, proxy
+host-suffix, telegra.ph, proxy
+host-suffix, telegram-cdn.org, proxy
+host-suffix, telegram.dog, proxy
+host-suffix, telegram.me, proxy
+host-suffix, telegram.org, proxy
+host-suffix, telegram.space, proxy
+host-suffix, telegramdownload.com, proxy
+host-suffix, telesco.pe, proxy
+host-suffix, tg.dev, proxy
+host-suffix, tx.me, proxy
+host-suffix, usercontent.dev, proxy

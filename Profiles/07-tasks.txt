@@ -1,0 +1,4 @@
+# Add to [task_local]; manual only, disabled initially.
+event-interaction https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Scripts/NetworkCheck.js, tag=Ultimate网络检测, enabled=false
+event-interaction https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/geo_location.js, tag=出口IP查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png, enabled=false
+event-interaction https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js, tag=流媒体可用性检测, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png, enabled=false

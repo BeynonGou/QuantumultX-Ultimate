@@ -1,0 +1,16 @@
+[
+  {
+    "type": "filter",
+    "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list",
+    "sha256": "2536aacb61b0d40b205d459df7f9beac4e3c0e23744a963e111a6147fabc8cc9",
+    "bytes": 27224,
+    "mode": "reference-only"
+  },
+  {
+    "type": "filter",
+    "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list",
+    "sha256": "b27f44faaf04388f5cf6effb82c9d4cdcf931a153f1d33c056f84855d20678f2",
+    "bytes": 2816,
+    "mode": "reference-only"
+  }
+]

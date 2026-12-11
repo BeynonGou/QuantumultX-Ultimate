@@ -1,0 +1,49 @@
+# QuantumultX-Ultimate / 海外社交
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Instagram/Instagram.list
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Threads/Threads.list
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Twitter/Twitter.list
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Facebook/Facebook.list
+host-suffix, ads-twitter.com, proxy
+host-suffix, cdninstagram.com, proxy
+host-suffix, cms-twdigitalassets.com, proxy
+host-suffix, facebook.com, proxy
+host-suffix, facebook.net, proxy
+host-suffix, facebookmail.com, proxy
+host-suffix, fb.com, proxy
+host-suffix, fb.me, proxy
+host-suffix, fbcdn.net, proxy
+host-suffix, fbsbx.com, proxy
+host-suffix, instagr.am, proxy
+host-suffix, instagram.com, proxy
+host-suffix, m.me, proxy
+host-suffix, messenger.com, proxy
+host-suffix, meta.com, proxy
+host-suffix, periscope.tv, proxy
+host-suffix, pscp.tv, proxy
+host-suffix, t.co, proxy
+host-suffix, tellapart.com, proxy
+host-suffix, threads.net, proxy
+host-suffix, tweetdeck.com, proxy
+host-suffix, twimg.co, proxy
+host-suffix, twimg.com, proxy
+host-suffix, twimg.org, proxy
+host-suffix, twitpic.com, proxy
+host-suffix, twitter.biz, proxy
+host-suffix, twitter.com, proxy
+host-suffix, twitter.jp, proxy
+host-suffix, twittercommunity.com, proxy
+host-suffix, twitterflightschool.com, proxy
+host-suffix, twitterinc.com, proxy
+host-suffix, twitteroauth.com, proxy
+host-suffix, twitterstat.us, proxy
+host-suffix, twtrdns.net, proxy
+host-suffix, twttr.com, proxy
+host-suffix, twttr.net, proxy
+host-suffix, twvid.com, proxy
+host-suffix, vine.co, proxy
+host-suffix, whatsapp.com, proxy
+host-suffix, whatsapp.net, proxy
+host-suffix, workplace.com, proxy
+host-suffix, x.com, proxy

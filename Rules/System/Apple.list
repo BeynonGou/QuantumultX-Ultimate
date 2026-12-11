@@ -1,0 +1,19 @@
+# QuantumultX-Ultimate / 苹果服务
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Apple/Apple.list
+host, www-cdn.icloud.com.akadns.net, direct
+host-suffix, aaplimg.com, direct
+host-suffix, apple-cloudkit.com, direct
+host-suffix, apple.co, direct
+host-suffix, apple.com, direct
+host-suffix, apple.com.cn, direct
+host-suffix, apple.news, direct
+host-suffix, appstore.com, direct
+host-suffix, cdn-apple.com, direct
+host-suffix, crashlytics.com, direct
+host-suffix, icloud-content.com, direct
+host-suffix, icloud.com, direct
+host-suffix, icloud.com.cn, direct
+host-suffix, me.com, direct
+host-suffix, mzstatic.com, direct

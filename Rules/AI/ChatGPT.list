@@ -1,0 +1,17 @@
+# QuantumultX-Ultimate / ChatGPT
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/OpenAI/OpenAI.list
+host, chat.openai.com.cdn.cloudflare.net, proxy
+host, openai-api.arkoselabs.com, proxy
+host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, proxy
+host, openaicomproductionae4b.blob.core.windows.net, proxy
+host, production-openaicom-storage.azureedge.net, proxy
+host-suffix, ai.com, proxy
+host-suffix, chatgpt.com, proxy
+host-suffix, chatgpt.livekit.cloud, proxy
+host-suffix, oaistatic.com, proxy
+host-suffix, oaiusercontent.com, proxy
+host-suffix, openai.com, proxy
+host-suffix, openaiapi-site.azureedge.net, proxy
+host-suffix, openaicom.imgix.net, proxy

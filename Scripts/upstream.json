@@ -1,0 +1,16 @@
+[
+  {
+    "type": "script",
+    "url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/geo_location.js",
+    "sha256": "d76b2888019a257c321405839637965ccf33f796b93a05f5a7b697bd3f7e1000",
+    "bytes": 4593,
+    "mode": "reference-only"
+  },
+  {
+    "type": "script",
+    "url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js",
+    "sha256": "64970f9a7b230da08d7d5989605c9a9f73fbb7b94c3b3c01b2cab3eea8f09783",
+    "bytes": 25217,
+    "mode": "reference-only"
+  }
+]

@@ -1,0 +1,7 @@
+# QuantumultX-Ultimate / 微信
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/WeChat/WeChat.list
+host-suffix, servicewechat.com, direct
+host-suffix, tenpay.com, direct
+host-suffix, wechat.com, direct

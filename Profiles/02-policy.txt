@@ -1,0 +1,21 @@
+# Add each line to existing [policy] only after native filter checks.
+# Built-in proxy/direct selection; no node tags or nesting beyond built-ins; choose manually.
+static = ChatGPT, proxy, direct
+static = Claude, proxy, direct
+static = Gemini, proxy, direct
+static = 其他AI, proxy, direct
+static = Spotify, proxy, direct
+static = 海外社交, proxy, direct
+static = Telegram, proxy, direct
+static = Discord, proxy, direct
+static = YouTube, proxy, direct
+static = Netflix, proxy, direct
+static = 国际影视, proxy, direct
+static = GitHub, proxy, direct
+static = 海外短视频, proxy, direct
+static = 苹果服务, direct, proxy
+static = 微软服务, direct, proxy
+static = Steam, direct, proxy
+static = 哔哩哔哩, direct, proxy
+static = 微信, direct, proxy
+static = NAS局域网, direct, proxy

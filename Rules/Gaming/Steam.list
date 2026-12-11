@@ -1,0 +1,10 @@
+# QuantumultX-Ultimate / Steam
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Steam/Steam.list
+host-suffix, steam-chat.com, direct
+host-suffix, steamcdn-a.akamaihd.net, direct
+host-suffix, steamgames.com, direct
+host-suffix, steampowered.com, direct
+host-suffix, steamstat.us, direct
+host-suffix, steamstatic.com, direct

@@ -1,0 +1,21 @@
+# Paste individual lines in the existing [filter_remote]; never import as complete profile.
+# Defaults retain native proxy/direct; switch on ONE item only.
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/ChatGPT.list, tag=ChatGPT, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/Claude.list, tag=Claude, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/Gemini.list, tag=Gemini, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/AI/OtherAI.list, tag=其他AI, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/Spotify.list, tag=Spotify, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/OverseasSocial.list, tag=海外社交, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/Telegram.list, tag=Telegram, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/Discord.list, tag=Discord, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/YouTube.list, tag=YouTube, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/Netflix.list, tag=Netflix, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Media/InternationalMedia.list, tag=国际影视, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Development/GitHub.list, tag=GitHub, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Social/TikTok.list, tag=海外短视频, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/System/Apple.list, tag=苹果服务, force-policy=direct, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/System/Microsoft.list, tag=微软服务, force-policy=direct, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Gaming/Steam.list, tag=Steam, force-policy=direct, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Domestic/BiliBili.list, tag=哔哩哔哩, force-policy=direct, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Domestic/WeChat.list, tag=微信, force-policy=direct, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/BeynonGou/QuantumultX-Ultimate/main/Rules/Network/LAN.list, tag=NAS局域网, force-policy=direct, update-interval=86400, opt-parser=false, enabled=false

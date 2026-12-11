@@ -1,0 +1,35 @@
+# QuantumultX-Ultimate / 海外短视频
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/TikTok/TikTok.list
+host, lf16-effectcdn.byteeffecttos-g.com, proxy
+host, lf16-pkgcdn.pitaya-clientai.com, proxy
+host, p16-tiktokcdn-com.akamaized.net, proxy
+host, trae-api-sg.mchost.guru, proxy
+host-suffix, bytedapm.com, proxy
+host-suffix, bytegecko-i18n.com, proxy
+host-suffix, byteintlapi.com, proxy
+host-suffix, byteoversea.com, proxy
+host-suffix, capcut.com, proxy
+host-suffix, capcutapi.com, proxy
+host-suffix, capcutapi.us, proxy
+host-suffix, capcutstatic.com, proxy
+host-suffix, ibytedtos.com, proxy
+host-suffix, ibyteimg.com, proxy
+host-suffix, ipstatp.com, proxy
+host-suffix, isnssdk.com, proxy
+host-suffix, marscode.com, proxy
+host-suffix, muscdn.com, proxy
+host-suffix, musical.ly, proxy
+host-suffix, sgpstatp.com, proxy
+host-suffix, tik-tokapi.com, proxy
+host-suffix, tiktok.com, proxy
+host-suffix, tiktokcdn-us.com, proxy
+host-suffix, tiktokcdn.com, proxy
+host-suffix, tiktokd.net, proxy
+host-suffix, tiktokd.org, proxy
+host-suffix, tiktokmusic.app, proxy
+host-suffix, tiktokv.com, proxy
+host-suffix, tiktokv.us, proxy
+host-suffix, trae.ai, proxy
+host-suffix, ttwebview.com, proxy

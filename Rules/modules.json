@@ -1,0 +1,249 @@
+[
+  {
+    "path": "Rules/AI/ChatGPT.list",
+    "policy": "ChatGPT",
+    "default": "proxy",
+    "count": 13,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/OpenAI/OpenAI.list",
+        "sha256": "6ec16f5da986a15c62e80192f5b445dcdaf88607987923120761c1388eeb243d"
+      }
+    ]
+  },
+  {
+    "path": "Rules/AI/Claude.list",
+    "policy": "Claude",
+    "default": "proxy",
+    "count": 2,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Claude/Claude.list",
+        "sha256": "bcf41ba79464a16d8305cf1c6f18c69d023ccd33ea1b84834daaa47cc0d5dfea"
+      }
+    ]
+  },
+  {
+    "path": "Rules/AI/Gemini.list",
+    "policy": "Gemini",
+    "default": "proxy",
+    "count": 6,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Gemini/Gemini.list",
+        "sha256": "9e488fd027a55ec5bfeeeda1ab4a9022364c1d47dfd140293e02835d3303980f"
+      }
+    ]
+  },
+  {
+    "path": "Rules/AI/OtherAI.list",
+    "policy": "其他AI",
+    "default": "proxy",
+    "count": 2,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Copilot/Copilot.list",
+        "sha256": "b6bd07a9aaa109d44915b23b19d1d05948cc137dc7e2a5c3240d9a81c6e6b3a4"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Media/Spotify.list",
+    "policy": "Spotify",
+    "default": "proxy",
+    "count": 26,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Spotify/Spotify.list",
+        "sha256": "d29fa087d00317231e7de7c8cd4aa9ca91ed0c51660fbf76101b719d8ac5e78c"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Social/OverseasSocial.list",
+    "policy": "海外社交",
+    "default": "proxy",
+    "count": 42,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Instagram/Instagram.list",
+        "sha256": "6e38a62bfb1681ec875882c95a3df94b4180ccb45d17ef716289b0c7dd9f56c9"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Threads/Threads.list",
+        "sha256": "9c0e3bfffd65fb7f551f35de72630605f9380abfbae9656ddad0d0933844e5a3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Twitter/Twitter.list",
+        "sha256": "71cc825be928852e43158d45075e036fad558d0d212c0703c192ed5651bbfcb4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Facebook/Facebook.list",
+        "sha256": "9f437681b4e84671e9cfab5c85e29bc74dc85d071486c259e19cac78edf3b521"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Social/Telegram.list",
+    "policy": "Telegram",
+    "default": "proxy",
+    "count": 24,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Telegram/Telegram.list",
+        "sha256": "986f8e7d587ce42c3bb472e6a2e9cffd42a413240d32c02cc363c4d6367141fe"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Social/Discord.list",
+    "policy": "Discord",
+    "default": "proxy",
+    "count": 29,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Discord/Discord.list",
+        "sha256": "8b4ea92aa617fc9697f45a1cd276b47d3b96bd07019584aebcde5f6aae0fddf2"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Media/YouTube.list",
+    "policy": "YouTube",
+    "default": "proxy",
+    "count": 180,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/YouTube/YouTube.list",
+        "sha256": "6c011f1b2d03f664799bd8f01718bef9c8b071209d5602bfed18bb5db4a8c9e4"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Media/Netflix.list",
+    "policy": "Netflix",
+    "default": "proxy",
+    "count": 31,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Netflix/Netflix.list",
+        "sha256": "eb95ba340fc9b3013e6b66a64270d20e4142b0f9b8cde1bac060725742331ec7"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Media/InternationalMedia.list",
+    "policy": "国际影视",
+    "default": "proxy",
+    "count": 242,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Disney/Disney.list",
+        "sha256": "f2682e12018f9019b2edae52ceee57cb1964d792ae4b3647c88b81f30fe41022"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/PrimeVideo/PrimeVideo.list",
+        "sha256": "c51ccfea4d51a4b259a2cabb7988cd28c02c60b7265617d2f866ace7a150f4af"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/HBO/HBO.list",
+        "sha256": "824fcce1ad8bee157a94e048a4130832cc1d21d843cbdea86def1c378ec59b3d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Twitch/Twitch.list",
+        "sha256": "1f79f5ec91170a7ab00bfbe3fb13a44be7e693de10b0ac9810d2bd850867b1b6"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Development/GitHub.list",
+    "policy": "GitHub",
+    "default": "proxy",
+    "count": 29,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/GitHub/GitHub.list",
+        "sha256": "413f664aa29692e83879422ee6d35ced46dd135ebd85f67afaf554ab14391f77"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Social/TikTok.list",
+    "policy": "海外短视频",
+    "default": "proxy",
+    "count": 31,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/TikTok/TikTok.list",
+        "sha256": "b1a9cc643f72d4f105bf2eb1ba916ae7c56d34014355d97c1ff98f41006b9f75"
+      }
+    ]
+  },
+  {
+    "path": "Rules/System/Apple.list",
+    "policy": "苹果服务",
+    "default": "direct",
+    "count": 15,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Apple/Apple.list",
+        "sha256": "966cb314803464ea516243104ed97aaa695d44da71f46b4c72bf8a14e7c67931"
+      }
+    ]
+  },
+  {
+    "path": "Rules/System/Microsoft.list",
+    "policy": "微软服务",
+    "default": "direct",
+    "count": 8,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Microsoft/Microsoft.list",
+        "sha256": "7de40c9424a4a1ab793a38f58dbf64c25ef68f9e812618abf3751a853561c800"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Gaming/Steam.list",
+    "policy": "Steam",
+    "default": "direct",
+    "count": 6,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Steam/Steam.list",
+        "sha256": "efcb69d6e8c0fb893b9b834e4fab1cc79cb9a6ceaa1338c15204bfd7f47626ff"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Domestic/BiliBili.list",
+    "policy": "哔哩哔哩",
+    "default": "direct",
+    "count": 6,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/BiliBili/BiliBili.list",
+        "sha256": "fd0f422e30fb78a490adfd23cae3cb02ddc9c85a1a1c46a1e620c2de5b987df6"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Domestic/WeChat.list",
+    "policy": "微信",
+    "default": "direct",
+    "count": 3,
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/WeChat/WeChat.list",
+        "sha256": "f2b1097292162858845d3b4f99058f047e0715bef4a0e6202b40a10af5c38e2c"
+      }
+    ]
+  },
+  {
+    "path": "Rules/Network/LAN.list",
+    "policy": "NAS局域网",
+    "default": "direct",
+    "count": 4,
+    "sources": []
+  }
+]

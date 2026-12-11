@@ -1,0 +1,11 @@
+*.p12
+*.pem
+*.key
+*.mobileconfig
+*.env
+.env*
+Private/
+private/
+*.conf
+!Rewrite/*.conf
+__pycache__/

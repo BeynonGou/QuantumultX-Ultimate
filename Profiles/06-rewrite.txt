@@ -1,0 +1,3 @@
+# Add individually in [rewrite_remote]. MITM certificate stays on phone.
+https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/AmapAds.conf, tag=高德地图净化, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/GoofishAds.conf, tag=闲鱼净化, update-interval=86400, opt-parser=false, enabled=false

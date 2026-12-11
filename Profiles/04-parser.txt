@@ -1,0 +1,2 @@
+# Only this line goes into existing [general], and only if needed.
+resource_parser_url=https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js

@@ -1,0 +1,12 @@
+# QuantumultX-Ultimate / 微软服务
+# Derived from blackmatrix7/ios_rule_script (GPL-2.0); modified 2026-12-11.
+# Selected domain records, normalized type and policy. Source and license: Docs/SOURCES.md, LICENSE.
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Microsoft/Microsoft.list
+host, officecdn-microsoft-com.akamaized.net, direct
+host-suffix, msecnd.net, direct
+host-suffix, office365.com, direct
+host-suffix, outlook.com, direct
+host-suffix, s-microsoft.com, direct
+host-suffix, visualstudio.com, direct
+host-suffix, windows.com, direct
+host-suffix, windowsupdate.com, direct

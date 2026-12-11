@@ -1,0 +1,5 @@
+# RFC 1918 and IPv4 loopback; optional, keep airport original LAN rules if already working.
+ip-cidr, 10.0.0.0/8, direct
+ip-cidr, 172.16.0.0/12, direct
+ip-cidr, 192.168.0.0/16, direct
+ip-cidr, 127.0.0.0/8, direct

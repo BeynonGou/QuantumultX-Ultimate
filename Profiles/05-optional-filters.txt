@@ -1,0 +1,3 @@
+# Requires parser. Disabled by default. Add to [filter_remote]; review before use.
+https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list, tag=广告拦截 RuleGo, force-policy=reject, update-interval=86400, opt-parser=true, enabled=false
+https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list, tag=隐私保护 RuleGo, force-policy=reject, update-interval=86400, opt-parser=true, enabled=false
