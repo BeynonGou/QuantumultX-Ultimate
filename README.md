@@ -5,7 +5,7 @@
 初始模块版本；通过静态检查，尚未进行 iPhone Wi-Fi 真机验收。此仓库不是机场替代配置，不提供完整配置、节点或 DNS。保留手机中已正常联网的原配置。
 
 - 19 个独立规则模块，699 条经公开来源确认的规则（含可选 LAN）。
-- 策略由 iPhone 自己管理；原生 proxy/direct 保底。
+- 策略由 iPhone 自己管理；19 个应用/LAN 策略和 [12 个进阶策略模板](Profiles/09-optional-node-groups.txt)，原生 proxy/direct 保底。
 - 上游脚本、解析器、重写、图标采用链接引用；未知授权不镜像。
 - GitHub Actions 仅审计，不自动下载覆盖稳定规则。
 

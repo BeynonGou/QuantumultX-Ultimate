@@ -1,0 +1,14 @@
+# OPTIONAL. Only add individual groups to existing [policy] after both networks pass.
+# These are explicit generic filters based on previously verified region labels. Confirm live nodes in QX before using.
+static = 全球加速, proxy, direct
+url-latency-benchmark = 自动选择, server-tag-regex=^(?!.*(?:试用|直连)).*(?:香港|台湾|日本|新加坡|美国).*$, check-interval=1800, alive-checking=false, tolerance=50
+available = 故障转移, server-tag-regex=^(?!.*(?:试用|直连)).*(?:香港|台湾|日本|新加坡|美国).*$
+static = 广告拦截, reject, direct
+static = 隐私保护, reject, direct
+static = 兜底分流, proxy, direct
+static = 香港节点, server-tag-regex=香港
+static = 台湾节点, server-tag-regex=台湾
+static = 日本节点, server-tag-regex=日本
+static = 新加坡节点, server-tag-regex=新加坡
+static = 美国节点, server-tag-regex=美国
+static = 全部节点, server-tag-regex=.*

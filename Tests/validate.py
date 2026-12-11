@@ -53,7 +53,7 @@ for f in (ROOT/'Profiles').glob('*.txt'):
             require('enabled=false' in l,f.name+': default enabled')
 # Detect accidental credentials/config files. The test itself uses split string literals.
 for p in ROOT.rglob('*'):
-    if not p.is_file() or p.name=='LICENSE' or '__pycache__' in p.parts: continue
+    if not p.is_file() or p.name=='LICENSE' or '__pycache__' in p.parts or '.git' in p.relative_to(ROOT).parts: continue
     require(p.suffix not in ('.p12','.pem','.key','.mobileconfig','.conf'),str(p)+': prohibited file')
     s=p.read_text(encoding='utf-8')
     bad=['doata'+'.net', 'vmess'+ '=', 'shadowsocks'+ '=', 'trojan'+ '=', 'private'+'-key=', '-----BEGIN '+'PRIVATE KEY-----', 'ghp'+'_']
